@@ -1,0 +1,11 @@
+# Release binaries are published as GitHub Release ASSETS, never committed to git.
+# Committing them would bloat the repo's history by ~180 MB per release, permanently
+# (git keeps every blob forever, even after a later deletion). Keep this repo tiny —
+# upload the binaries to a Release via `gh release create` instead.
+*.exe
+*.zip
+*.nupkg
+*.msix
+RELEASES
+releases.*.json
+assets.*.json
