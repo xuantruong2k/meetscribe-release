@@ -6,6 +6,7 @@
 *.zip
 *.nupkg
 *.msix
+*.dmg
 RELEASES
 releases.*.json
 assets.*.json
